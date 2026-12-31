@@ -34,18 +34,10 @@ button{font:inherit}.shell{width:min(100%,720px);min-height:590px;position:relat
     <div class="footer">MADE WITH LOVE · JUST FOR JOE</div>
   </section>
 
-  <section class="screen" id="puzzle">
-    <div class="eyebrow">Chapter I · A little memory</div>
-    <h2 class="title">Put our moment<br>back together(I only have this😭🙏🌟)</h2>
-    <p class="subtitle">How to play: Tap one piece, then another, to swap their places.</p>
-    <div class="puzzle" id="puzzleBoard" aria-label="Nine-piece photo puzzle"></div>
-    <p class="puzzle-help">When all nine pieces are in the right place, press “Okay”.</p>
-    <div class="status" id="puzzleStatus" aria-live="polite">A little patience, detective. ♡</div>
-    <div class="center"><button class="btn" id="checkPuzzle" onclick="checkPuzzle()">Okay</button></div>
-  </section>
+
 
   <section class="screen" id="letter">
-    <div class="eyebrow">Chapter II · Things I want you to know</div>
+    <div class="eyebrow">Chapter I · Things I want you to know</div>
     <h2 class="title">A letter for you, Joe.</h2>
     <p class="subtitle">Read slowly. There's no hurry here.</p>
     <div class="letter-scroll">
@@ -67,7 +59,7 @@ button{font:inherit}.shell{width:min(100%,720px);min-height:590px;position:relat
   </section>
 
   <section class="screen" id="jars">
-    <div class="eyebrow">Chapter III · Three little promises</div>
+    <div class="eyebrow">Chapter II · Three little promises</div>
     <h2 class="title">A promise in a jar.</h2>
     <p class="subtitle">HOW TO PLAY😋:<br><br>Choose a jar and keep tapping it until it opens. Each one takes a different number of taps.</p>
     <div class="jars">
@@ -82,7 +74,7 @@ button{font:inherit}.shell{width:min(100%,720px);min-height:590px;position:relat
   </section>
 
   <section class="screen" id="song1">
-    <div class="eyebrow">Chapter IV · A song that reminds me of you</div>
+    <div class="eyebrow">Chapter III · A song that reminds me of you</div>
     <h2 class="title">Aaradhike</h2>
     <p class="subtitle">Some songs are just songs to other people. For me, some songs have your name written all over them.</p>
     <div class="track-card">
@@ -113,7 +105,7 @@ button{font:inherit}.shell{width:min(100%,720px);min-height:590px;position:relat
   </section>
 
   <section class="screen" id="song2">
-    <div class="eyebrow">Chapter V · For the moments when I miss you(idk i miss you everytime when i hear this🥀🫠🤍)(</div>
+    <div class="eyebrow">Chapter IV · For the moments when I miss you(idk i miss you everytime when i hear this🥀🫠🤍)(</div>
     <h2 class="title">Nenjadiye</h2>
     <p class="subtitle">Whenever I hear this one, I wish you were a little closer.</p>
     <div class="track-card">
